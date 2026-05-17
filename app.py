@@ -16,6 +16,7 @@ class User(db.Model):
 
     date_joined = db.Column(db.DateTime)
 
+# new code added
 @app.route("/")
 
 def home():
